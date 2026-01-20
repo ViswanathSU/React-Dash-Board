@@ -10,7 +10,7 @@ import {
   Link,
 } from "@mui/material";
 import VisibilityOffIcon from "@mui/icons-material/VisibilityOff";
-import Frame63 from "../assets/Frame 63.png";
+import Frame63 from "../assets/loginsiginImages/Frame 63.png";
 import { useNavigate } from "react-router-dom";
 
 function SignUp() {

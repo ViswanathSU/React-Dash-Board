@@ -8,15 +8,17 @@ import {
   Card,
   Link,
 } from "@mui/material";
-import Frame63 from "../assets/Frame 63.png";
-import Google from "../assets/Googlee.png";
-import Vector from "../assets/Vector.png";
+import Frame63 from "../assets/loginsiginImages/Frame 63.png";
+import Google from "../assets/loginsiginImages/Googlee.png";
+import Vector from "../assets/loginsiginImages/Vector.png";
 import { useNavigate } from "react-router-dom";
+import Sidebar from "../components/NavBar";
 
 function Login() {
   const navigate = useNavigate();
   return (
     <Toolbar sx={{ p: { xs: 2, md: 3 }, justifyContent: "center", bgcolor: "#F4F5F9", margin:"0%"}}>
+      <Sidebar/>
       <Card
         sx={{
           borderRadius: "30px",
